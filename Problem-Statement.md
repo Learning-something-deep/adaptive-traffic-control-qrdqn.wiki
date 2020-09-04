@@ -1,7 +1,6 @@
 Traffic management is an area of great interest where lots of research takes place. We aim to apply Deep Reinforcement Learning to solve the traffic management problem. Our aim is to find an optimal policy to route traffic in order to reduce congestion and waiting times. For our project we have taken a real-world 4-junction road network from Texas, USA using OpenStreetmap.
 
-
-
+![pic1_osm](https://user-images.githubusercontent.com/37629187/92227679-3e090280-eec4-11ea-9b88-1bef8a2cff7b.jpg)
 
 We use Simulation of Urban Mobility (SUMO) software to simulate traffic scenarios. Using SUMO, traffic patterns are generated and are used to test the Deep Reinforcement Learning algorithm.
 
